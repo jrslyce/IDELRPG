@@ -7,10 +7,12 @@
     "build": "pnpm -r build",
     "test": "vitest run",
     "typecheck": "pnpm -r typecheck",
-    "idelrpg": "node packages/cli/dist/index.js"
+    "idelrpg": "node packages/cli/dist/index.js",
+    "idelrpg:mcp": "node packages/mcp-server/dist/index.js"
   },
   "dependencies": {
-    "@idelrpg/cli": "workspace:*"
+    "@idelrpg/cli": "workspace:*",
+    "@idelrpg/mcp-server": "workspace:*"
   },
   "devDependencies": {
     "@types/node": "^24.0.0",

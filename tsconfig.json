@@ -5,6 +5,7 @@
     { "path": "./packages/scoring" },
     { "path": "./packages/validation" },
     { "path": "./packages/storage" },
-    { "path": "./packages/cli" }
+    { "path": "./packages/cli" },
+    { "path": "./packages/mcp-server" }
   ]
 }

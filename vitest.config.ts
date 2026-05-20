@@ -7,7 +7,8 @@ export default defineConfig({
       "@idelrpg/core": path.resolve(__dirname, "packages/core/src"),
       "@idelrpg/scoring": path.resolve(__dirname, "packages/scoring/src"),
       "@idelrpg/storage": path.resolve(__dirname, "packages/storage/src"),
-      "@idelrpg/validation": path.resolve(__dirname, "packages/validation/src")
+      "@idelrpg/validation": path.resolve(__dirname, "packages/validation/src"),
+      "@idelrpg/mcp-server": path.resolve(__dirname, "packages/mcp-server/src")
     }
   },
   test: {

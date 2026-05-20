@@ -1,0 +1,19 @@
+{
+  "name": "@idelrpg/mcp-server",
+  "version": "0.1.0",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "idelrpg-mcp": "bin/idelrpg-mcp.js"
+  },
+  "scripts": {
+    "build": "tsc -b",
+    "typecheck": "tsc -b --pretty false"
+  },
+  "dependencies": {
+    "@idelrpg/core": "workspace:*",
+    "@idelrpg/scoring": "workspace:*",
+    "@idelrpg/storage": "workspace:*",
+    "@modelcontextprotocol/sdk": "^1.23.0"
+  }
+}

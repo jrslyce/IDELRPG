@@ -16,3 +16,44 @@ pnpm idelrpg profile
 ```
 
 State is stored locally in `.ide-rpg/ide-rpg.sqlite`.
+
+## MCP Server
+
+Build the workspace, then run the stdio MCP server from any repo you want IDEL RPG to track:
+
+```bash
+pnpm build
+pnpm idelrpg:mcp
+```
+
+For Codex or another MCP client, configure a stdio server with:
+
+```json
+{
+  "mcpServers": {
+    "idelrpg": {
+      "command": "node",
+      "args": [
+        "/Users/jared/Documents/Codex/2026-05-20/can-you-see-my-conversation-here/packages/mcp-server/dist/index.js"
+      ]
+    }
+  }
+}
+```
+
+Available tools:
+
+- `initialize`
+- `create_quest`
+- `list_quests`
+- `start_quest`
+- `get_current_quest`
+- `submit_validation_result`
+- `claim_reward`
+- `show_profile`
+
+Available resources:
+
+- `idelrpg://profile`
+- `idelrpg://quests/current`
+- `idelrpg://quests`
