@@ -1,0 +1,6 @@
+node_modules/
+dist/
+*.tsbuildinfo
+.ide-rpg/
+coverage/
+.DS_Store

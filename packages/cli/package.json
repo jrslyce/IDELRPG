@@ -1,0 +1,20 @@
+{
+  "name": "@idelrpg/cli",
+  "version": "0.1.0",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "idelrpg": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc -b",
+    "typecheck": "tsc -b --pretty false"
+  },
+  "dependencies": {
+    "@idelrpg/core": "workspace:*",
+    "@idelrpg/scoring": "workspace:*",
+    "@idelrpg/storage": "workspace:*",
+    "@idelrpg/validation": "workspace:*",
+    "commander": "^14.0.0"
+  }
+}
