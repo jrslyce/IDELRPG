@@ -1,4 +1,5 @@
 # IDEL RPG
+<img width="2528" height="1696" alt="idelrpg" src="https://github.com/user-attachments/assets/453b8c6f-19aa-4b41-ad4b-b7101dc80c78" />
 
 IDEL RPG is a local-first RPG layer for agent-assisted software development. This repository starts with the CLI prototype: create a quest, validate real work, claim XP, and grow a tiny engineering guild.
 
